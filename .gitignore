@@ -1,0 +1,17 @@
+# Distribuições geradas
+/guia-overwatch.html
+/overwatch-coach.zip
+# Materiais de trabalho locais
+/backups/
+/sources/
+/build.py
+/update_abilities.py
+/update_visuals.py
+/roster.json
+# Credenciais e arquivos temporários
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.DS_Store

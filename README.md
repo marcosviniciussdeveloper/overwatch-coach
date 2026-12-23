@@ -1,0 +1,50 @@
+# Overwatch Coach
+
+Guia interativo em português para aprender heróis, preparar lutas e comparar confrontos de Overwatch.
+
+## Recursos
+
+- Biblioteca com 55 heróis, retratos, busca, filtros por função e favoritos.
+- Guias individuais com posicionamento, counters, decisões e exercícios.
+- Modo de partida e comparador de dois heróis.
+- Habilidades e aprimoramentos com ícones, dicas e clipes oficiais.
+- Destaques da temporada com fontes, recorte e limites dos dados.
+- Temas claro e escuro, com layout para computador e celular.
+
+## Rodar localmente
+
+Abra `index.html` no navegador, ou execute na pasta do projeto:
+
+```sh
+python3 -m http.server 8765 --bind 127.0.0.1
+```
+
+Acesse http://127.0.0.1:8765/. Não precisa instalar dependências.
+
+## Organização
+
+| Arquivo ou pasta | Conteúdo |
+| --- | --- |
+| `index.html` | Estrutura e navegação inicial |
+| `style.css`, `light.css` | Layout, componentes e temas |
+| `script.js` | Navegação, busca, filtros e interações |
+| `data.js` | Guias, habilidades e dados consultados |
+| `images/`, `media/`, `fonts/` | Retratos, ícones e fontes locais |
+| `package_site.py` | Gera o HTML único e o ZIP para distribuição |
+
+Para gerar as versões de distribuição, execute `python3 package_site.py`.
+Os arquivos gerados são ignorados pelo Git para evitar duplicar os recursos.
+Retratos, ícones e fontes são locais; prévias e vídeos oficiais precisam de internet.
+
+## Dados e fontes
+
+O conteúdo registra consultas em **23/12/2026** e não se atualiza automaticamente.
+O guia tático assume competitivo 5v5. A seção de estatísticas informa seus próprios filtros e limitações; taxas agregadas não representam resultados de duelos.
+
+- [Heróis e habilidades oficiais](https://overwatch.blizzard.com/pt-br/heroes/)
+- [Notas oficiais de atualização](https://overwatch.blizzard.com/pt-br/news/patch-notes/)
+- [Estatísticas oficiais](https://overwatch.blizzard.com/en-us/rates/)
+
+## Créditos
+
+Projeto independente de fã, sem afiliação oficial. Overwatch, personagens, imagens, ícones e clipes pertencem à Blizzard Entertainment e aos respectivos titulares. A disponibilidade pública deste repositório não concede direitos sobre esses materiais.

@@ -1,0 +1,37 @@
+OVERWATCH COACH — Guia do Marcos
+
+Abra index.html no navegador depois de extrair a pasta. Não precisa instalar nada.
+A versão guia-overwatch.html entregue separadamente contém tudo em um só arquivo.
+
+55 heróis, com retratos oficiais, busca, filtros por função, favoritos e guias.
+Os favoritos são salvos neste navegador quando o armazenamento está disponível.
+As imagens estão na pasta images. As fontes de texto estão incluídas na pasta fonts; o conteúdo funciona offline.
+
+Premissa: competitivo 5v5. Não extrapolar para 6v6 ou Stadium.
+Elenco, funções, nomes de habilidades e retratos: galeria e fichas oficiais
+consultadas em 23/12/2026. Patch consultado até o adendo de 23/12/2026.
+Recomendações de counters são leituras táticas, não estatísticas de duelo.
+Taxas de vitória e escolha são apresentadas na seção Temporada e meta, com recorte e data; não são taxas de duelo. Sem atualização automática.
+
+Fontes:
+https://overwatch.blizzard.com/pt-br/heroes/
+https://overwatch.blizzard.com/pt-br/news/patch-notes/
+Cada guia possui o link da ficha específica do herói.
+
+Site independente de fã. Imagens e marcas pertencem à Blizzard Entertainment.
+Consulte o README.md para executar o projeto e gerar os arquivos de distribuição.
+
+Navegação atualizada: o botão abre uma página de herói na mesma aba, com endereço #heroi=nome. Use Voltar do navegador, Biblioteca, o seletor ou os botões anterior/próximo. Seções: plano, counters, posição e treino. A preparação da luta dura somente até trocar de herói.
+
+Modo de partida: cinco decisões rápidas por herói. Comparador: escolha dois heróis, inverta lados e consulte interações já cadastradas; duelos sem análise específica são identificados. As sugestões de troca respeitam a função selecionada. Habilidades: 283 descrições resumidas de 55 fichas oficiais consultadas em 23/12/2026, com dicas táticas separadas das descrições.
+
+Entenda o herói: introdução tática individual dos 55 personagens, com papel na luta, criação de vantagem, alvo e erro a evitar. Agora é a primeira seção ao abrir um guia.
+
+Oficina visual: 283 habilidades com ícones e clipes oficiais, 220 aprimoramentos com ícones, kit padrão separado de aprimoramentos e seletor por retratos, busca e função. Ícones e retratos funcionam offline. Prévias e vídeos oficiais precisam de internet; os vídeos só carregam ao clicar. Podem mostrar uma versão anterior do jogo e não substituem a descrição atual. Cards e fundos foram redesenhados. Há exercícios curtos de três passos por habilidade; não são cursos gravados.
+
+Temporada e meta: 6ª Temporada Perseguindo Sombras, iniciada em 08/12/2026. Snapshot oficial de taxas de vitória e escolha dos 55 heróis em 23/12/2026: Competitive Role Queue, Mouse & Keyboard, Americas, All Tiers, All Maps, All Roles. O site oficial não oferece filtro separado 5v5/6v6; não atribuir estes números exclusivamente ao 5v5. Resumo de patch inclui adendo de Orisa em 23/12 e Carnificina em 18/12, com contexto tático separado.
+Habilidades: vídeo e orientação lado a lado no computador; lista de ícones com rolagem no celular; paleta por herói e abas de uso, contexto da luta e aprimoramentos vinculados.
+
+Tema: claro e colorido por padrão; botão de sol/lua alterna todo o site e salva a escolha neste navegador quando o armazenamento está disponível. CSS da paleta clara em light.css.
+
+Destaques da temporada: página própria em #temporada, acessível pelo banner e pelos cards de acesso dos guias. Seleção de seis heróis por resultados e presença no recorte, com critérios visíveis, empates identificados e filtros por função. Tema claro com fundos coloridos por função; ícones de sol/lua em SVG para evitar corte.
