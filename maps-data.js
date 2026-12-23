@@ -25,7 +25,11 @@ window.MAP_GUIDES = [
         "height": "Conteste as passarelas quando elas impedirem a aproximação do grupo.",
         "cover": "Mantenha distância das bordas e use os pilares para interromper a visão."
       }
-    ]
+    ],
+    "mapImage": "https://drive.google.com/thumbnail?id=1pskvTj33hpqgtTvcqTNi_EIfjCc0dAkq&sz=w1600",
+    "mapCredit": "Coggle / StatBanana",
+    "mapSource": "https://overwatch.statbanana.com/images",
+    "mapImageNote": "Planta histórica de referência. Reformulações recentes podem não aparecer; nos mapas de Controle, a imagem reúne os submapas."
   },
   {
     "id": "circuit-royal",
@@ -53,7 +57,11 @@ window.MAP_GUIDES = [
         "height": "Confira os acessos superiores antes de agrupar na rota da carga.",
         "cover": "No interior, pilares e cantos permitem encurtar as linhas de tiro."
       }
-    ]
+    ],
+    "mapImage": "https://i.imgur.com/d8nAs5z_d.webp?maxwidth=760&fidelity=grand",
+    "mapCredit": "blake8086 · capturas aéreas",
+    "mapSource": "https://imgur.com/a/8njn2xs",
+    "mapImageNote": "Captura aérea comunitária. A versão exata do jogo não foi identificada na imagem."
   },
   {
     "id": "watchpoint-gibraltar",
@@ -81,7 +89,11 @@ window.MAP_GUIDES = [
         "height": "As plataformas próximas do fim exigem atenção aos acessos laterais.",
         "cover": "Avance de estrutura em estrutura, mantendo uma rota de volta."
       }
-    ]
+    ],
+    "mapImage": "https://drive.google.com/thumbnail?id=1-w09SeRfOSeJTMF2nPFB_h-4r7m9tRWL&sz=w1600",
+    "mapCredit": "Coggle / StatBanana",
+    "mapSource": "https://overwatch.statbanana.com/images",
+    "mapImageNote": "Planta histórica de referência. Reformulações recentes podem não aparecer; nos mapas de Controle, a imagem reúne os submapas."
   },
   {
     "id": "dorado",
@@ -109,7 +121,11 @@ window.MAP_GUIDES = [
         "height": "Confira as passarelas antes de avançar com toda a equipe.",
         "cover": "Use pilares e cantos internos para recuperar os recursos defensivos."
       }
-    ]
+    ],
+    "mapImage": "https://drive.google.com/thumbnail?id=1yz09tpSGZ31oWeAFFq5rNbAPR-esZ7S3&sz=w1600",
+    "mapCredit": "Coggle / StatBanana",
+    "mapSource": "https://overwatch.statbanana.com/images",
+    "mapImageNote": "Planta histórica de referência. Reformulações recentes podem não aparecer; nos mapas de Controle, a imagem reúne os submapas."
   },
   {
     "id": "numbani",
@@ -137,7 +153,11 @@ window.MAP_GUIDES = [
         "height": "Confira os acessos superiores próximos da chegada.",
         "cover": "No contato curto, guarde um recurso para voltar atrás da quina."
       }
-    ]
+    ],
+    "mapImage": "https://drive.google.com/thumbnail?id=1gMfY5tXi-30QuyTNDn2KGMdTy7turxWa&sz=w1600",
+    "mapCredit": "Coggle / StatBanana",
+    "mapSource": "https://overwatch.statbanana.com/images",
+    "mapImageNote": "Planta histórica de referência. Reformulações recentes podem não aparecer; nos mapas de Controle, a imagem reúne os submapas."
   },
   {
     "id": "lijiang-tower",
@@ -165,7 +185,11 @@ window.MAP_GUIDES = [
         "height": "Observe os ângulos externos que conseguem disparar para dentro do ponto.",
         "cover": "As paredes internas reduzem o fogo cruzado; evite parar nas entradas expostas."
       }
-    ]
+    ],
+    "mapImage": "https://drive.google.com/thumbnail?id=1J5FcpgmjrFhXvXIjFU6vGe9IK96uuHn8&sz=w1600",
+    "mapCredit": "Coggle / StatBanana",
+    "mapSource": "https://overwatch.statbanana.com/images",
+    "mapImageNote": "Planta histórica de referência. Reformulações recentes podem não aparecer; nos mapas de Controle, a imagem reúne os submapas."
   },
   {
     "id": "ilios",
@@ -193,7 +217,11 @@ window.MAP_GUIDES = [
         "height": "Atiradores conseguem pressionar a longa linha do objetivo.",
         "cover": "Use colunas e ruínas para cortar visão e reposicionar após ser localizado."
       }
-    ]
+    ],
+    "mapImage": "https://drive.google.com/thumbnail?id=1brKnmjy9HK7jyq_Gn16fgm2wbKEM7LjF&sz=w1600",
+    "mapCredit": "Coggle / StatBanana",
+    "mapSource": "https://overwatch.statbanana.com/images",
+    "mapImageNote": "Planta histórica de referência. Reformulações recentes podem não aparecer; nos mapas de Controle, a imagem reúne os submapas."
   },
   {
     "id": "esperanca",
@@ -221,6 +249,10 @@ window.MAP_GUIDES = [
         "height": "Se a altura bloqueia o retorno, remova essa pressão antes do contato principal.",
         "cover": "Use paredes e caminhos laterais para aproximar; não transforme a retomada em entradas individuais."
       }
-    ]
+    ],
+    "mapImage": "https://i.imgur.com/jvW82nJ_d.webp?maxwidth=760&fidelity=grand",
+    "mapCredit": "blake8086 · capturas aéreas",
+    "mapSource": "https://imgur.com/a/8njn2xs",
+    "mapImageNote": "Captura aérea comunitária. A versão exata do jogo não foi identificada na imagem."
   }
 ];
