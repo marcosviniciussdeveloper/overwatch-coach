@@ -35,3 +35,5 @@ Habilidades: vídeo e orientação lado a lado no computador; lista de ícones c
 Tema: claro e colorido por padrão; botão de sol/lua alterna todo o site e salva a escolha neste navegador quando o armazenamento está disponível. CSS da paleta clara em light.css.
 
 Destaques da temporada: página própria em #temporada, acessível pelo banner e pelos cards de acesso dos guias. Seleção de seis heróis por resultados e presença no recorte, com critérios visíveis, empates identificados e filtros por função. Tema claro com fundos coloridos por função; ícones de sol/lua em SVG para evitar corte.
+
+Novos recursos: planos para 8 mapas e 24 trechos/submapas, escolha de lado e função e um esquema conceitual clicável de rota, altura e cobertura. O esquema não é uma planta real. Comparador com roteiro visual e ícones de habilidades em três confrontos cadastrados. Instalação como aplicativo em navegadores compatíveis via HTTPS ou localhost; acesso offline depende do preparo dos recursos. Veja o README para os limites da validação offline.

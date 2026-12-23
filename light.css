@@ -225,3 +225,6 @@ html[data-theme=light] .season-news-row article:first-child{background:#e1d8ff}
 html[data-theme=light] .season-news-row article:last-child{background:#ccebdc}
 html[data-theme=light] .guide-notes{background:#dce6f9;border:0;border-radius:22px}
 html[data-theme=light] footer{background:#d7e2f7;border-color:#c3d2eb;color:#4d607e}
+html[data-theme=light] .quick-tools button{background:linear-gradient(120deg,#dddbff,#eae4ff);color:#493f86;border:0;box-shadow:0 8px 20px #17377c10}
+html[data-theme=light] .map-terrain,html[data-theme=light] .map-picks article{background:#e0eaff;border:0}html[data-theme=light] .map-adjust{background:#ccefe3;border:0}html[data-theme=light] #install-dialog{background:#f4f7ff;border-color:#c5d2ee}html[data-theme=light] .offline-status{background:#c9efdf;color:#185a45}
+html[data-theme=light] .duel-exchange{background:#e4edff;border-color:#c8d7ef}html[data-theme=light] .duel-timing article:first-child{background:#ffebc4}html[data-theme=light] .duel-timing article:nth-child(2){background:#dce3ff}html[data-theme=light] .duel-timing article:last-child{background:#ccefe3}

@@ -10,6 +10,10 @@ Guia interativo em português para aprender heróis, preparar lutas e comparar c
 - Habilidades e aprimoramentos com ícones, dicas e clipes oficiais.
 - Destaques da temporada com fontes, recorte e limites dos dados.
 - Temas claro e escuro, com layout para computador e celular.
+- Planos para 8 mapas e 24 trechos/submapas, com seleção de função e lado.
+- Esquema de decisão clicável para rota, altura e cobertura (ilustrativo, não é a planta real).
+- Comparador com três etapas e ligações visuais de habilidades para Zarya × D.Va, Zarya × Orisa e Winston × Genji.
+- Manifesto de aplicativo, ícones e armazenamento offline dos guias e recursos locais.
 
 ## Rodar localmente
 
@@ -48,3 +52,25 @@ O guia tático assume competitivo 5v5. A seção de estatísticas informa seus p
 ## Créditos
 
 Projeto independente de fã, sem afiliação oficial. Overwatch, personagens, imagens, ícones e clipes pertencem à Blizzard Entertainment e aos respectivos titulares. A disponibilidade pública deste repositório não concede direitos sobre esses materiais.
+
+## Instalar como aplicativo
+
+Sirva a pasta em HTTPS ou localhost e abra **Instalar aplicativo** na biblioteca. Navegadores compatíveis oferecem a instalação; o painel também apresenta instruções para Android, computador e iOS. O primeiro acesso precisa de conexão para preparar os recursos locais. Vídeos e fontes externas continuam precisando de internet.
+
+O manifesto usa caminhos relativos e o cache suporta hospedagem na raiz ou em uma subpasta. Para atualizar a lista de arquivos e a versão do cache após editar o projeto:
+
+```sh
+python3 build_offline.py
+```
+
+`package_site.py` também executa essa etapa. Quando houver uma versão nova pronta, o painel de instalação oferece **Aplicar atualização**. A instalação depende do suporte do navegador. A hospedagem pública em HTTPS ainda não foi ativada neste projeto.
+
+## Verificação
+
+```sh
+node --test tests/offline-worker.test.cjs
+```
+
+O teste cobre o conteúdo offline na raiz e numa subpasta e a exclusão de conteúdo de terceiros. Os seletores foram verificados em 72 combinações de mapa, trecho e função, além dos temas e do layout móvel.
+
+Limite da validação: o navegador embutido concluiu o preparo dos 570 arquivos, mas a reabertura completa com o servidor desligado falhou. A instalação e a persistência offline em um navegador final ainda precisam de validação; os testes isolados do cache não substituem essa etapa.
