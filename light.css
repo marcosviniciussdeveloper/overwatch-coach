@@ -270,3 +270,14 @@ html[data-theme=light] [data-map-role=Dano] .map-picks article{border-top-color:
 html[data-theme=light] [data-map-role=Suporte] .map-picks article{border-top-color:#287561}
 html[data-theme=light] footer{background:#e9edf3;border-color:#dce2e9;color:#596677}
 html[data-theme=light] .mode-segments{background:#e7ecf3;border-color:#dde4ee}html[data-theme=light] .theme-toggle{background:#fff}html[data-theme=light] .perk-window button[aria-pressed=true],html[data-theme=light] .perk-pick[aria-pressed=true],html[data-theme=light] .perk-plan-slot .plan-level{color:#fff}html[data-theme=light] .perk-visual.perk-fit,html[data-theme=light] .perk-visual.perk-chosen{border-color:var(--hero-accent)}html[data-theme=light] .perk-visual{background:#fff}html[data-theme=light] .match-decision{background:#fff;border-color:#dce2e9}html[data-theme=light] .match-decision.is-ready{border-color:var(--hero-accent)}html[data-theme=light] .match-decision summary strong{color:#24334b}html[data-theme=light] .site-footer{background:transparent;color:#68758a;border-top:1px solid #e0e5ed}
+
+/* Guide clair: surfaces neutres et identité du héros dans les accents. */
+html[data-theme=light] #hero-page .hero-banner{background:radial-gradient(ellipse at 12% 50%,rgba(var(--hero-rgb),.18),transparent 70%),#f8f9fc;border:1px solid rgba(var(--hero-rgb),.2);box-shadow:0 12px 32px #25365009}
+html[data-theme=light] #hero-page .study-content{background:#fff;border-color:#e0e5ed;box-shadow:0 8px 28px #26365008}
+html[data-theme=light] #hero-page .study-nav button[aria-pressed=true]{background:rgba(var(--hero-rgb),.1);color:var(--hero-accent);box-shadow:inset 3px 0 var(--hero-accent)}
+html[data-theme=light] #hero-page :is(.perk-visual,.match-decision){background:linear-gradient(140deg,rgba(var(--hero-rgb),.035),transparent 65%),#fff;box-shadow:0 4px 14px #26365006}
+html[data-theme=light] #hero-page .perk-visual.perk-fit{border-color:rgba(var(--hero-rgb),.48);box-shadow:0 5px 18px rgba(var(--hero-rgb),.08)}
+html[data-theme=light] #hero-page .perk-goals button[aria-pressed=true]{background:rgba(var(--hero-rgb),.1);color:var(--hero-accent);border-color:var(--hero-accent)}
+html[data-theme=light] #hero-page .perk-use-rule{background:rgba(var(--hero-rgb),.065)}
+html[data-theme=light] #hero-page .perk-avoid-rule{background:#f8f1ec}
+html[data-theme=light] #hero-page :is(.perk-results-label,.perk-no-match,.perk-short-reason){color:#56647a}

@@ -10,10 +10,10 @@ const rules=[
  ['controle',/repuls|repel|desaceler|atordo|levita.*inimig|empurr/,'Você consegue conectar o controle para criar espaço ou interromper uma entrada.','O alvo evita o efeito ou você gasta o recurso sem ajuda para aproveitar.']
 ];
 const specific={
- 'Fortificação Móvel':['Você precisa avançar ou manter disparos durante Fortificar.','Não substitui cobertura nem cria acesso a uma altura.'],
+ 'Fortificação Móvel':['Você precisa avançar ou manter disparos durante Fortificar.','Você precisa alcançar uma altura ou pretende avançar sem cobertura.'],
  'Protocolo Defensivo':['O risco da sua luta é cair durante a carga do Rompante Terrano.','O problema acontece antes da suprema; o efeito depende dela.'],
  'Dardo Pesado':['Você consegue acertar Dardo Energético contra paredes ou afastar uma entrada.','Você erra o dardo ou enfrenta lutas abertas sem parede próxima.'],
- 'Barreira Protetora':['A equipe precisa de uma barreira para uma janela de exposição.','Ela transforma o Giro: confira a mudança de uso antes de escolher.'],
+ 'Barreira Protetora':['A equipe precisa de uma barreira para uma janela de exposição.','Você precisa manter o Giro do Dardo em vez de substituí-lo por uma barreira.'],
  'Sistema de Escudo':['Você consegue absorver dano com Matriz e sobreviver para recuperar os escudos.','O dano que mais ameaça você não é absorvido pela Matriz.'],
  'Fusão de Precisão':['Você consegue ativar a redução de dispersão e manter disparos no alvo.','Você precisa mais de sobrevivência e não mantém uma janela de tiro.'],
  'Propulsão Extra':['Você usa Propulsores para acertar uma entrada planejada, preservando uma saída.','Você já está avançando longe demais da equipe.'],
