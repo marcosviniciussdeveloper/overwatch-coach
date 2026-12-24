@@ -84,3 +84,16 @@ Seis plantas são referências históricas de Coggle / StatBanana e duas são ca
 As sugestões permitem informar herói atual, dificuldade, adversário, estilo da equipe e domínio do personagem. Dificuldade de execução favorece ajustar o herói atual; pressão de um adversário usa apenas respostas já registradas no guia. O terreno é um dos fatores, sem tratar o mapa como uma ordem para trocar.
 
 O tema claro usa fundo neutro e cards claros. Azul identifica tanque, cobre identifica Dano e verde identifica suporte. O guia abre com um resumo; as explicações completas ficam em detalhes expansíveis.
+
+## Revisão de mapas e escolhas de aprimoramentos
+
+- Ataque e defesa agora usam orientações de rota distintas em mapas com lados.
+- Zoom, deslocamento e aba de dica são preservados por mapa durante a sessão.
+- Estado de carregamento, nova tentativa e aviso de planta histórica ficam visíveis.
+- O contexto de inimigo acompanha a função da dificuldade informada. Dificuldade de acesso considera mobilidade; aprendizado não apaga automaticamente um problema de confronto.
+- Os 220 aprimoramentos dos 55 heróis têm orientação condicional por objetivo: sobrevivência, mobilidade, pressão, equipe e controle. A triagem usa o texto do efeito; 20 opções de tanque possuem notas táticas específicas. Não é um ranking de meta. Cada nível pode ter uma, duas ou nenhuma opção relacionada ao objetivo.
+- Há seletor persistente de 5v5/6v6. Os guias detalhados, comparador e perks são de 5v5. O 6v6 oferece orientação geral por função e terreno, com aviso explícito de revisão pendente de confrontos e perks específicos. Stadium não está incluído.
+- Fontes: notas oficiais de 18/12 e adendo de 23/12/2026; ficha oficial de Orisa conferida novamente nesta revisão. Os demais efeitos são o retrato das fichas coletadas em 23/12, sem nova auditoria individual de todo o elenco nesta etapa.
+- O preparo do cache usa uma URL de versão por recurso para evitar reutilização de arquivos antigos na atualização. A instalação e a persistência offline no dispositivo final seguem pendentes de validação. Plantas externas e vídeos precisam de internet.
+
+Verificação: `node --test tests/*.test.cjs`.
