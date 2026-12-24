@@ -228,3 +228,44 @@ html[data-theme=light] footer{background:#d7e2f7;border-color:#c3d2eb;color:#4d6
 html[data-theme=light] .quick-tools button{background:linear-gradient(120deg,#dddbff,#eae4ff);color:#493f86;border:0;box-shadow:0 8px 20px #17377c10}
 html[data-theme=light] .map-terrain,html[data-theme=light] .map-picks article{background:#e0eaff;border:0}html[data-theme=light] .map-adjust{background:#ccefe3;border:0}html[data-theme=light] #install-dialog{background:#f4f7ff;border-color:#c5d2ee}html[data-theme=light] .offline-status{background:#c9efdf;color:#185a45}
 html[data-theme=light] .duel-exchange{background:#e4edff;border-color:#c8d7ef}html[data-theme=light] .duel-timing article:first-child{background:#ffebc4}html[data-theme=light] .duel-timing article:nth-child(2){background:#dce3ff}html[data-theme=light] .duel-timing article:last-child{background:#ccefe3}
+/* Sistema visual neutro. A cor informa a função em vez de preencher cada bloco. */
+html[data-theme=light]{--bg:#f2f4f7;--panel:#fff;--line:#dce2e9;--muted:#596677;--text:#223047;--orange:#365e9d;--green:#287561;--red:#ad4d4d}
+html[data-theme=light] body{background:#f2f4f7}
+html[data-theme=light] .topbar{background:#fafbfc;border-bottom:1px solid #e0e5eb;box-shadow:none}
+html[data-theme=light] .brand-mark,html[data-theme=light] .hero h1 em{color:#365e9d}
+html[data-theme=light] :is(.search,.theme-toggle,.filters button){background:#fff;border-color:#dce2e9;color:#40506a}
+html[data-theme=light] .filters button.active,html[data-theme=light] .filters button:hover{background:#365e9d;border-color:#365e9d;color:#fff}
+html[data-theme=light] .season-promo,html[data-theme=light] .season-cover{background:linear-gradient(115deg,#243d68,#45638a);box-shadow:none}
+html[data-theme=light] .season-promo-cta{background:#f2f5fa;color:#27446f;box-shadow:none}
+html[data-theme=light] .quick-tools :is(a,button),html[data-theme=light] .quick-tools a:first-child,html[data-theme=light] .quick-tools a:last-child{background:#fff;border:1px solid #dce2e9;color:#30445f;box-shadow:none}
+html[data-theme=light] .quick-tools :is(a,button):hover{border-color:#95aac6;background:#f8faff}
+html[data-theme=light] :is(.feature,.guide-notes){background:#e9edf3;border:0;box-shadow:none}
+html[data-theme=light] .card{--card-wash:#fff;--role-accent:#365e9d;--role-soft:#e9f0fa;background:#fff;border:1px solid #e0e5eb;border-top:3px solid var(--role-accent);box-shadow:0 4px 12px #22304706}
+html[data-theme=light] .card[data-hero-role=Dano]{--card-wash:#fff;--role-accent:#a76337;--role-soft:#f6eee8;border:1px solid #e0e5eb;border-top:3px solid var(--role-accent)}
+html[data-theme=light] .card[data-hero-role=Suporte]{--card-wash:#fff;--role-accent:#287561;--role-soft:#e7f1ed;border:1px solid #e0e5eb;border-top:3px solid var(--role-accent)}
+html[data-theme=light] .card .portrait{background:radial-gradient(ellipse at 50% 70%,var(--role-soft),#f8f9fb 80%)}
+html[data-theme=light] .card .portrait:after{background:linear-gradient(transparent,#fff)}
+html[data-theme=light] .card .card-body{background:#fff}
+html[data-theme=light] .card .role{background:var(--role-soft);color:var(--role-accent)}
+html[data-theme=light] .card .open-guide{color:var(--role-accent)}
+html[data-theme=light] .card .counter-faces button{background:#f7f9fc;border-color:#e2e7ef;color:#46566d}
+html[data-theme=light] .hero-banner{background:#e9edf3;border:1px solid #dce2e9;box-shadow:none}
+html[data-theme=light] .study-content{background:#fff;border:1px solid #dce2e9;box-shadow:none}
+html[data-theme=light] :is(.ability-spotlight,.skill-coaching,.skill-definition,.plan-cards .detail-section,.perk-visual,.stat-snapshot article,.season-facts article,.duel-exchange,.duel-timing article,.duel-timing article:first-child,.duel-timing article:nth-child(2),.duel-timing article:last-child){background:#f8f9fb;border-color:#e0e5eb;box-shadow:none}
+html[data-theme=light] .ability-stage-header{background:rgba(var(--hero-rgb),.09);border-color:#dce2e9}
+html[data-theme=light] .ability-tile{background:#f3f5f8;border-color:#e0e5eb}
+html[data-theme=light] .ability-tile[aria-pressed=true]{background:rgba(var(--hero-rgb),.1);border-color:var(--hero-accent)}
+html[data-theme=light] .context-tabs{background:#edf0f4;border-color:transparent}
+html[data-theme=light] .context-tabs button[aria-pressed=true]{background:#fff}
+html[data-theme=light] .season-portal{background:#edf1f7;border:1px solid #dce2e9;color:#344c70;box-shadow:none}
+html[data-theme=light] .season-portal :is(small,.portal-symbol,span:last-child){color:#536b8e}
+html[data-theme=light] .spotlight-card{--spot-wash:#fff;border:1px solid #e0e5eb;border-top:3px solid #365e9d;background:#fff;box-shadow:none}
+html[data-theme=light] .spotlight-card[data-spot-role=Dano]{--spot-wash:#fff;border:1px solid #e0e5eb;border-top:3px solid #a76337}
+html[data-theme=light] .spotlight-card[data-spot-role=Suporte]{--spot-wash:#fff;border:1px solid #e0e5eb;border-top:3px solid #287561}
+html[data-theme=light] .spotlight-image{background:#edf1f5}
+html[data-theme=light] .spotlight-method,html[data-theme=light] .season-news-row article:first-child,html[data-theme=light] .season-news-row article:last-child{background:#e9edf3;border:0;box-shadow:none}
+html[data-theme=light] :is(.real-map,.map-brief,.map-picks article,.overview-summary article){background:#fff;border:1px solid #dce2e9;box-shadow:none}
+html[data-theme=light] .map-picks article{border-top:3px solid #365e9d}
+html[data-theme=light] [data-map-role=Dano] .map-picks article{border-top-color:#a76337}
+html[data-theme=light] [data-map-role=Suporte] .map-picks article{border-top-color:#287561}
+html[data-theme=light] footer{background:#e9edf3;border-color:#dce2e9;color:#596677}

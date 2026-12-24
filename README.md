@@ -11,7 +11,7 @@ Guia interativo em português para aprender heróis, preparar lutas e comparar c
 - Destaques da temporada com fontes, recorte e limites dos dados.
 - Temas claro e escuro, com layout para computador e celular.
 - Planos para 8 mapas e 24 trechos/submapas, com seleção de função e lado.
-- Esquema de decisão clicável para rota, altura e cobertura (ilustrativo, não é a planta real).
+- Plantas reais com zoom, fontes identificadas e dicas de rota, altura e cobertura.
 - Comparador com três etapas e ligações visuais de habilidades para Zarya × D.Va, Zarya × Orisa e Winston × Genji.
 - Manifesto de aplicativo, ícones e armazenamento offline dos guias e recursos locais.
 
@@ -74,3 +74,13 @@ node --test tests/offline-worker.test.cjs
 O teste cobre o conteúdo offline na raiz e numa subpasta e a exclusão de conteúdo de terceiros. Os seletores foram verificados em 72 combinações de mapa, trecho e função, além dos temas e do layout móvel.
 
 Limite da validação: o navegador embutido concluiu o preparo dos 570 arquivos, mas a reabertura completa com o servidor desligado falhou. A instalação e a persistência offline em um navegador final ainda precisam de validação; os testes isolados do cache não substituem essa etapa.
+
+## Revisão de mapas e leitura
+
+A visão genérica foi substituída por plantas reais vistas de cima. O seletor troca a imagem para o mapa escolhido; zoom e ajuste permitem explorar a planta. O trecho selecionado muda as orientações, sem inventar coordenadas sobre a imagem geral.
+
+Seis plantas são referências históricas de Coggle / StatBanana e duas são capturas comunitárias de blake8086. Fontes e limites aparecem ao lado de cada imagem. As imagens são carregadas das fontes externas, não redistribuídas no repositório, e precisam de internet. Os planos em texto continuam no pacote local. Reformulações recentes podem não aparecer nas plantas históricas.
+
+As sugestões permitem informar herói atual, dificuldade, adversário, estilo da equipe e domínio do personagem. Dificuldade de execução favorece ajustar o herói atual; pressão de um adversário usa apenas respostas já registradas no guia. O terreno é um dos fatores, sem tratar o mapa como uma ordem para trocar.
+
+O tema claro usa fundo neutro e cards claros. Azul identifica tanque, cobre identifica Dano e verde identifica suporte. O guia abre com um resumo; as explicações completas ficam em detalhes expansíveis.
