@@ -43,5 +43,6 @@ function explain(perk,goal,context={}){
  return {tags,fit:tags.includes(goal)&&!unavailable,unavailable,ultimateOnly,when:custom?.[0]||selected?.[2]||'Você usa com frequência a habilidade afetada e consegue cumprir a condição descrita.',limit:custom?.[1]||selected?.[3]||'A condição da descrição raramente acontece na sua luta.',basis:custom?'Leitura tática específica':'Triagem pelo efeito descrito'};
 }
 function recommend(hero,goal,context={}){return ['Menor','Principal'].map(tier=>{const all=(hero.perks||[]).filter(p=>p.tier===tier);return {tier,all,matches:all.filter(p=>explain(p,goal,context).fit)}});}
-window.PERK_COACH={goals,explain,recommend};
+function availableGoals(hero){return Object.keys(goals).filter(goal=>(hero.perks||[]).some(p=>explain(p,goal).fit));}
+window.PERK_COACH={goals,explain,recommend,availableGoals};
 })();

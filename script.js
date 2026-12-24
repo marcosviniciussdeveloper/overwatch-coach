@@ -131,7 +131,9 @@ const uiGlyph=key=>`<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stro
 let perkGoal='todos';
 function perkChoicesHTML(h){
  const labels={sobreviver:'Sobreviver',mobilidade:'Chegar ao alvo',pressao:'Pressionar',equipe:'Apoiar',controle:'Controlar'};
- return `<div class="perk-studio-head"><h3>Qual perk usar?</h3><p>Toque no seu objetivo. As perks indicadas ficam marcadas.</p></div><div class="perk-goals" role="group" aria-label="Marcar perks para seu objetivo">${Object.keys(labels).map(id=>`<button data-perk-goal="${id}" aria-pressed="${id===perkGoal}">${uiGlyph(id)}<span>${labels[id]}</span></button>`).join('')}</div><div id="perk-choices" aria-live="polite">${perkChoicesBody(h,perkGoal)}</div><details class="perk-method"><summary>Sobre estas dicas</summary><p>Leitura tática dos efeitos cadastrados para 5v5. As categorias marcam as perks relacionadas ao objetivo, sem ranking de meta. Mais de uma pode servir: observe a condição de uso. A indicação não considera automaticamente a composição da sua partida.</p></details>`;
+ const available=window.PERK_COACH.availableGoals(h);
+ if(perkGoal!=='todos'&&!available.includes(perkGoal))perkGoal='todos';
+ return `<div class="perk-studio-head"><h3>Qual perk usar?</h3><p>Objetivos das perks de ${escape(h.name)}. Toque para marcar as indicações.</p></div><div class="perk-goals" role="group" aria-label="Marcar perks para seu objetivo">${available.map(id=>`<button data-perk-goal="${id}" aria-pressed="${id===perkGoal}">${uiGlyph(id)}<span>${labels[id]}</span></button>`).join('')}</div><div id="perk-choices" aria-live="polite">${perkChoicesBody(h,perkGoal)}</div><details class="perk-method"><summary>Sobre estas dicas</summary><p>Só aparecem objetivos atendidos pelas perks cadastradas deste herói. Categoria ausente não significa que o kit não tenha essa capacidade. Leitura tática para 5v5. As categorias marcam as perks relacionadas ao objetivo, sem ranking de meta. Mais de uma pode servir: observe a condição de uso. A indicação não considera automaticamente a composição da sua partida.</p></details>`;
 }
 function perkChoicesBody(h,goal){
  const coach=window.PERK_COACH,allGoals=goal==='todos';
