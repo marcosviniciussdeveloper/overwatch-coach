@@ -281,3 +281,18 @@ html[data-theme=light] #hero-page .perk-goals button[aria-pressed=true]{backgrou
 html[data-theme=light] #hero-page .perk-use-rule{background:rgba(var(--hero-rgb),.065)}
 html[data-theme=light] #hero-page .perk-avoid-rule{background:#f8f1ec}
 html[data-theme=light] #hero-page :is(.perk-results-label,.perk-no-match,.perk-short-reason){color:#56647a}
+
+html[data-theme=light] #hero-page{--guide-base:#f5f6f9;--guide-surface:color-mix(in srgb,var(--hero-accent) 4%,#fff);--guide-raised:color-mix(in srgb,var(--hero-accent) 7%,#fff);--line:color-mix(in srgb,var(--hero-accent) 24%,#e1e5eb)}
+html[data-theme=light] #hero-page .hero-banner{background:radial-gradient(ellipse at 15% 65%,rgba(var(--hero-rgb),.26),transparent 80%),var(--guide-base);border-color:var(--line)}
+html[data-theme=light] #hero-page .study-content{background:var(--guide-surface);border-color:var(--line)}
+html[data-theme=light] #hero-page :is(.overview-summary article,.plan-cards .detail-section,.matchup,.checklist,.ability-spotlight,.skill-definition,.skill-coaching,.perk-visual,.match-decision,.duel-exchange,.duel-timing article,.stat-snapshot article,.season-facts article,.six-guide,.six-pending){background:var(--guide-raised);border-color:var(--line);box-shadow:0 4px 14px #26365005}
+html[data-theme=light] #hero-page :is(.ability-stage-header,.ability-rail,.context-tabs,.season-portal){background:color-mix(in srgb,var(--hero-accent) 11%,#fff);border-color:var(--line)}
+html[data-theme=light] #hero-page .study-nav{background:color-mix(in srgb,var(--hero-accent) 6%,#f5f6f9)}
+html[data-theme=light] #hero-page .study-nav button[aria-pressed=true]{background:color-mix(in srgb,var(--hero-accent) 13%,#fff);color:var(--hero-accent);border-color:var(--line)}
+html[data-theme=light] #hero-page :is(.journey-link,.save-hero,.hero-pagination button,.ability-tile,.perk-goals button,.portrait-select){background:var(--guide-raised);border-color:var(--line);color:var(--hero-accent)}
+html[data-theme=light] #hero-page :is(.loadout-tabs button,.context-tabs button,.ability-tile,.perk-goals button)[aria-pressed=true]{background:color-mix(in srgb,var(--hero-accent) 12%,#fff);color:var(--hero-accent);border-color:var(--hero-accent)}
+html[data-theme=light] #hero-page :is(.hero-banner p:not(.eyebrow),.matchup p,.checklist p){color:#42516a}
+html[data-theme=light] #hero-page .perk-visual.perk-fit{border-color:var(--hero-accent)}
+
+html[data-theme=light] #hero-page :is(.loadout-tabs button,.context-tabs button,.ability-tile){background:var(--guide-raised);border-color:var(--line);color:var(--text)}
+html[data-theme=light] #hero-page :is(.loadout-tabs button,.context-tabs button,.ability-tile)[aria-pressed=true]{background:color-mix(in srgb,var(--hero-accent) 12%,#fff);color:var(--hero-accent);border-color:var(--hero-accent)}

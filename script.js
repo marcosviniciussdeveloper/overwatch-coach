@@ -106,11 +106,12 @@ function applyHeroTheme(h){
  const raw=heroPalette[h.id]||'#52799b',rgb=raw.match(/[a-f\d]{2}/gi).map(x=>parseInt(x,16)),light=document.documentElement.dataset.theme==='light';
  let ink=light?[...rgb]:rgb.map(v=>Math.round(v+(255-v)*.48));
  const luminance=c=>c.map(v=>{v/=255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4}).reduce((n,v,i)=>n+v*[.2126,.7152,.0722][i],0);
- if(light)while(1.05/(luminance(ink)+.05)<4.7)ink=ink.map(v=>Math.floor(v*.94));
+ if(light)while(1.05/(luminance(ink)+.05)<6)ink=ink.map(v=>Math.floor(v*.94));
  const accent='#'+ink.map(v=>v.toString(16).padStart(2,'0')).join('');
- page.dataset.heroRole=h.role;page.style.setProperty('--orange',accent);page.style.setProperty('--hero-accent',accent);page.style.setProperty('--hero-rgb',rgb.join(','));
+ document.documentElement.style.setProperty('--active-hero-accent',accent);document.documentElement.style.setProperty('--active-hero-rgb',rgb.join(','));page.dataset.heroRole=h.role;page.style.setProperty('--orange',accent);page.style.setProperty('--hero-accent',accent);page.style.setProperty('--hero-rgb',rgb.join(','));
 }
 function themeIcon(type){return type==='moon'?'<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.6A8.4 8.4 0 0 1 8.4 3.8a8.4 8.4 0 1 0 11.8 11.8Z"/></svg>':'<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';}
+window.applyHeroTheme=applyHeroTheme;
 function syncThemeButton(){const light=document.documentElement.dataset.theme==='light',b=document.querySelector('#theme-toggle');b.innerHTML=themeIcon(light?'moon':'sun')+'<span>'+(light?'Escuro':'Claro')+'</span>';b.setAttribute('aria-label',light?'Ativar tema escuro':'Ativar tema claro');b.setAttribute('aria-pressed',String(!light));const h=byId.get(page.dataset.hero);if(h)applyHeroTheme(h);}
 document.querySelector('#theme-toggle').addEventListener('click',()=>{const theme=document.documentElement.dataset.theme==='light'?'dark':'light';document.documentElement.dataset.theme=theme;try{localStorage.setItem('ow-coach-theme',theme);}catch{}syncThemeButton();});
 const skillExamples={
