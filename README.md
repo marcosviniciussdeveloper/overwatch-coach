@@ -105,3 +105,7 @@ O tema claro usa fundo neutro e cards claros. Azul identifica tanque, cobre iden
 - O preparo do cache usa uma URL de versão por recurso para evitar reutilização de arquivos antigos na atualização. A instalação e a persistência offline no dispositivo final seguem pendentes de validação. Plantas externas e vídeos precisam de internet.
 
 Verificação: `node --test tests/*.test.cjs`.
+
+## Oficina visual
+
+O cabeçalho usa botões de formato 5v5/6v6. Fontes e créditos ficam em detalhes recolhíveis. A oficina de perks usa objetivos com ícones, separa luta comum de uso da suprema (para os efeitos explicitamente revisados), e permite montar um plano com uma opção por nível. O plano é mantido apenas durante a sessão aberta, sem aplicar nada no jogo. O modo de partida usa quatro cards expansíveis com preparação por luta. Animações respeitam a preferência de movimento reduzido do navegador.

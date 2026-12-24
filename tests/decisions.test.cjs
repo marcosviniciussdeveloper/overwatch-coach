@@ -34,3 +34,12 @@ test('dificuldade de acesso e confronto não são ocultados pelo domínio inform
  assert.notEqual(recommend(m,m.phases[0],'Tanque',current,enemy,'tanque','auto','aprendendo').chosen[0].id,'orisa');
  assert.equal(recommend(m,m.phases[0],'Tanque',current,enemy,'execucao','auto','aprendendo').chosen[0].id,'orisa');
 });
+
+test('aprimoramento condicionado à suprema não vira indicação direta para luta comum',()=>{
+ const h=HEROES.find(h=>h.id==='orisa');
+ const common=PERK_COACH.recommend(h,'sobreviver',{window:'normal'})[0];
+ const ultimate=PERK_COACH.recommend(h,'sobreviver',{window:'ultimate'})[0];
+ assert.equal(common.matches.length,0);
+ assert.equal(ultimate.matches[0].name,'Protocolo Defensivo');
+ assert.ok(PERK_COACH.explain(h.perks[0],'sobreviver',{window:'normal'}).unavailable);
+});

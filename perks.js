@@ -31,15 +31,17 @@ const specific={
  'Hiperregeneração':['Você acerta Hiperesferas com consistência e precisa recuperar a barreira.','Você não conecta disparos ou o problema é sua própria posição.'],
  'Impacto Turbo':['Você conecta os acertos exigidos e consegue usar o corpo a corpo com segurança.','Você precisa se expor para ativar o golpe ou joga longe demais.']
 };
-function explain(perk,goal){
+function explain(perk,goal,context={}){
  const text=normalize(perk.description),matched=rules.filter(r=>r[1].test(text)),tags=matched.map(r=>r[0]);
  if(/aliad/.test(text)&&/cura|regenera|vida/.test(text)&&!/voce|propria|roubo de vida/.test(text)){const index=tags.indexOf('sobreviver');if(index>=0)tags.splice(index,1);}
  const exact={'Barreira Protetora':['sobreviver','equipe'],'Barreira Revitalizadora':['equipe'],'Vigilante':['equipe','mobilidade'],'Hiperregeneração':['sobreviver','equipe']};
  if(exact[perk.name])tags.splice(0,tags.length,...exact[perk.name]);
  const selected=matched.find(r=>r[0]===goal&&tags.includes(goal))||matched.find(r=>tags.includes(r[0]));
  const custom=specific[perk.name];
- return {tags,fit:tags.includes(goal),when:custom?.[0]||selected?.[2]||'Você usa com frequência a habilidade afetada e consegue cumprir a condição descrita.',limit:custom?.[1]||selected?.[3]||'A condição da descrição raramente acontece na sua luta.',basis:custom?'Leitura tática específica':'Triagem pelo efeito descrito'};
+ const ultimateOnly=['Protocolo Defensivo','Aterrissagem Pesada'].includes(perk.name);
+ const unavailable=ultimateOnly&&context.window==='normal';
+ return {tags,fit:tags.includes(goal)&&!unavailable,unavailable,ultimateOnly,when:custom?.[0]||selected?.[2]||'Você usa com frequência a habilidade afetada e consegue cumprir a condição descrita.',limit:custom?.[1]||selected?.[3]||'A condição da descrição raramente acontece na sua luta.',basis:custom?'Leitura tática específica':'Triagem pelo efeito descrito'};
 }
-function recommend(hero,goal){return ['Menor','Principal'].map(tier=>{const all=(hero.perks||[]).filter(p=>p.tier===tier);return {tier,all,matches:all.filter(p=>explain(p,goal).fit)}});}
+function recommend(hero,goal,context={}){return ['Menor','Principal'].map(tier=>{const all=(hero.perks||[]).filter(p=>p.tier===tier);return {tier,all,matches:all.filter(p=>explain(p,goal,context).fit)}});}
 window.PERK_COACH={goals,explain,recommend};
 })();
