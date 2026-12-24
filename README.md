@@ -15,6 +15,14 @@ Guia interativo em português para aprender heróis, preparar lutas e comparar c
 - Comparador com três etapas e ligações visuais de habilidades para Zarya × D.Va, Zarya × Orisa e Winston × Genji.
 - Manifesto de aplicativo, ícones e armazenamento offline dos guias e recursos locais.
 
+## Site publicado e atualização automática
+
+Acesse [Overwatch Coach](https://overwatch-coach.vercel.app/).
+
+O projeto Vercel `overwatch-coach`, na equipe Marcos' projects, está conectado a `marcosviniciussdeveloper/overwatch-coach`. A branch de produção é `main`; novos envios para essa branch iniciam uma publicação automática. Outras branches usam o ambiente de prévia. A configuração usa o preset Other, raiz do repositório e os arquivos estáticos existentes, sem dependências de build.
+
+Para usar o site atualizado, basta abrir o endereço público. Para editar uma cópia local, continue usando `git pull origin main` e envie as mudanças com Git. A atualização do código não atualiza automaticamente o conteúdo de patches e estatísticas, que precisa de revisão editorial. Uma aba instalada pode oferecer a atualização pelo painel de instalação do aplicativo.
+
 ## Rodar localmente
 
 Abra `index.html` no navegador, ou execute na pasta do projeto:
